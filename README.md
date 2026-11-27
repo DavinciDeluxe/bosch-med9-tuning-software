@@ -10,27 +10,27 @@
 
 | Brand | Bosch MED9 Variants | Supported ECU Identifiers |
 | :--- | :---: | :--- |
-| **VOLKSWAGEN** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
 | **AUDI** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
+| **BENTLEY** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
+| **CUPRA** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
+| **LAMBORGHINI** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
+| **PORSCHE** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
 | **SEAT** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
 | **SKODA** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
-| **CUPRA** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
-| **PORSCHE** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
-| **LAMBORGHINI** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
-| **BENTLEY** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
+| **VOLKSWAGEN** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
 | **OPEL** | 3 | `MED9`, `MED9.5`, `MED9.6.1` |
+| **PEUGEOT** | 2 | `MED9`, `MED9.1` |
 | **BMW** | 2 | `MED9`, `MED9.1.5` |
 | **MINI** | 2 | `MED9`, `MED9.1.5` |
 | **CHEVROLET** | 2 | `MED9`, `MED9.6.1` |
 | **VAUXHALL** | 2 | `MED9`, `MED9.6.1` |
-| **PEUGEOT** | 2 | `MED9`, `MED9.1` |
 | **FERRARI** | 2 | `MED9.6`, `MED9.6.1` |
-| **FORD** | 1 | `MED9` |
-| **MERCEDES-BENZ** | 1 | `MED9.7` |
-| **SMART** | 1 | `MED9.7` |
-| **MAYBACH** | 1 | `MED9.7` |
 | **CITROËN** | 1 | `MED9` |
 | **DS** | 1 | `MED9` |
+| **MERCEDES-BENZ** | 1 | `MED9.7` |
+| **FORD** | 1 | `MED9` |
+| **SMART** | 1 | `MED9.7` |
+| **MAYBACH** | 1 | `MED9.7` |
 
 👉 **[Open the full Bosch MED9 guide & test your file free at https://www.davincideluxe.fr/bosch-med9-tuning-software →](https://www.davincideluxe.fr/bosch-med9-tuning-software)**
 

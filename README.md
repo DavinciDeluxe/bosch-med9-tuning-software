@@ -19,11 +19,11 @@
 | **SKODA** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
 | **VOLKSWAGEN** | 13 | `MED9`, `MED9.1`, `MED9.1.1`, `MED9.1.2`, `MED9.1.3`, `MED9.1.4`, `MED9.1.5`, `MED9.5` … |
 | **OPEL** | 3 | `MED9`, `MED9.5`, `MED9.6.1` |
+| **CHEVROLET** | 3 | `MED9`, `MED9.5`, `MED9.6.1` |
+| **VAUXHALL** | 3 | `MED9`, `MED9.5`, `MED9.6.1` |
 | **PEUGEOT** | 2 | `MED9`, `MED9.1` |
 | **BMW** | 2 | `MED9`, `MED9.1.5` |
 | **MINI** | 2 | `MED9`, `MED9.1.5` |
-| **CHEVROLET** | 2 | `MED9`, `MED9.6.1` |
-| **VAUXHALL** | 2 | `MED9`, `MED9.6.1` |
 | **FERRARI** | 2 | `MED9.6`, `MED9.6.1` |
 | **CITROËN** | 1 | `MED9` |
 | **DS** | 1 | `MED9` |

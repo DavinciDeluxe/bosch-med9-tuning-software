@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-med9-tuning-software",
     "https://www.aesoftech.eu/bosch-med9-tuning-software"
   ],
-  "matched_variants_count": 125,
+  "matched_variants_count": 127,
   "brands": {
     "PEUGEOT": [
       "MED9",
@@ -63,6 +63,7 @@
     ],
     "CHEVROLET": [
       "MED9",
+      "MED9.5",
       "MED9.6.1"
     ],
     "CITROËN": [
@@ -85,6 +86,7 @@
     ],
     "VAUXHALL": [
       "MED9",
+      "MED9.5",
       "MED9.6.1"
     ],
     "DS": [
